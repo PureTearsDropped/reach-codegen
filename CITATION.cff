@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below (record the version or commit ID)."
+type: software
+title: "reach-codegen: code generation with typed outputs (refutation, confirmation, statistic) and a state-machine + compiler checker"
+authors:
+  - name: "PureTearsDropped"
+license: 0BSD
+version: "1.0.0"
+date-released: "2026-12-08"
+repository-code: "https://github.com/PureTearsDropped/reach-codegen"
+abstract: "A small code-generation model for a one-line, 26-token piece of Python that combines typed-reach-nn (per-token refutation [−1, 0), confirmation (0, 1] and statistic [0, 1); weights in (−1, 1)) with fsm-compiler-check (a state machine in the middle, the compiler at the end). Confirmation and the statistic are learned from training programs only; refutations from the checker's certain answers, including the located culprit of the model's own failed programs. Generation draws by the statistic among confirmed tokens, else among tokens not refuted, and repairs a failed program at the located token. Results for 8 seeds (mean and worst) at 2,000 and 20,000 training programs are included, for two networks, one network, and one network of the same size as the two. Valid means compiles, not correct in meaning. PyTorch."
+keywords:
+  - "code generation"
+  - "constrained decoding"
+  - "refutation"
+  - "confirmation"
+  - "compiler"

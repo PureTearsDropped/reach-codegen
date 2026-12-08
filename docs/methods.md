@@ -8,7 +8,7 @@ Short names used in the README and in the result files, with what each does.
 
 | name | meaning |
 | --- | --- |
-| `s` statistic | softmax probability, read as s = 2p − 1 ∈ (−1, 1); only ranks choices |
+| `s` statistic | softmax probability p ∈ [0, 1), the probability itself; only ranks choices |
 | `c` confirmation | evidence that the token may come; `c = 1` (reached) = confirmed, below 1 = undecided |
 | `r` refutation | evidence that the token may not come; `r = −1` (reached) = refuted, above −1 = undecided |
 | conflict | both reached for one token (rare; 0.006 % of slots) |

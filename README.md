@@ -130,6 +130,7 @@ of a training program; 2,000 training programs unless noted).
 | statistic, restricted to the confirmed set | 91.3 % (20,000 programs: 95.2 → 99.1 %) | ◎ |
 | confirmed, else not refuted (two outputs) | 93.1 / 86.9 % (20,000: 98.8 / 97.4 %), no dead ends | ◎ |
 | not refuted only | 85.6 % | ✗ "not refuted" ≠ "may come" |
+| no statistic trained (one network): draw ∝ confirmation evidence / uniform, within the confirmed set | 43.5 / 38.4 % and 38.7 / 31.2 % (40–47 % run to the length limit; with the statistic trained, 90.1 / 82.7 %) | ✗ does not stop |
 | bracket language, transformer FFN variants | positive/negative halves in [0, 1) + weights (−1, 1) fewest misses and false allows | ◎ |
 
 **Networks**
