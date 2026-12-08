@@ -71,7 +71,12 @@ mode. Fine-tuning is `uonly` and culprits are located with `tree` in every row.
 | one_wide | 20,000 | base | 92.8 / 87.4 % | 95.9 / 93.4 % | 98.4 / 97.8 % | 35 % |
 | one_wide | 20,000 | fine-tuned | 96.1 / 94.7 % | 97.7 / 96.2 % | 99.6 / 99.1 % | 36 % |
 
-(`one_wide` = one network with as many weights as the two networks of `separate` together.)
+Parameters: `one` 109,476 (one network, d = 64, hidden 171, three outputs); `separate` 215,572
+(two networks of that size, about twice `one`); `one_wide` 216,022 (one network, d = 92,
+hidden 240, about the same as `separate`). So `separate` vs `one_wide` compares at equal size,
+and `one` has about half the weights of the other two. In `separate` the statistic output of the
+confirmation/refutation network is not used (the statistic comes from the other network); its
+weights are counted above.
 
 What the table shows, and no more:
 
