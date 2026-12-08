@@ -1,5 +1,7 @@
 # reach-codegen
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24968315.svg)](https://doi.org/10.5281/zenodo.24968315)
+
 ⚠️ 生成AI使用・要検証 / AI-assisted; verify.
 
 A small code-generation model that combines
@@ -170,6 +172,10 @@ refuted are 0.006 % of slots and the compiler refused all of them.
   only refutations; tokens chosen at random are never confirmed.
 - Compiles = syntax; runs = does not crash. Correctness of meaning comes only from outside (data,
   specification, proof).
+
+## Citation
+
+See [CITATION.cff](CITATION.cff). DOI for 1.0.0: [10.5281/zenodo.24968315](https://doi.org/10.5281/zenodo.24968315).
 
 ## License
 
